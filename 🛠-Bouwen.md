@@ -38,7 +38,7 @@ export default (options) => {
   };
 ```
 
-Dit duurde wel een tijdje voordat het helemaal gelukt was maar vervolgens was het goed geïnstalleerd alleen wist ik niet helemaal hoe ik met Dato moest werken, ik heb hier toen hulp voor gevraagd aan Tolga die ook met Dato werkte. Hij liet mij zien hoe ik dat kon doen en op die manier wist ik ook hoe ik de data kon aanmaken in Dato.
+Dit duurde wel een tijdje voordat het helemaal gelukt was maar vervolgens was het goed geïnstalleerd alleen wist ik niet helemaal hoe ik met Dato moest werken, ik heb hier toen hulp voor gevraagd aan Tolga die ook met Dato werkte. Hij liet mij zien hoe ik dat kon doen en op die manier wist ik ook hoe ik de data kon aanmaken in Dato. Het declaren van de props lukte niet helemaal en daar heb ik vervolgens ook wat onderzoek naar gedaan samen met Tolga, toen kwamen we op een [artikel](https://vuejs.org/guide/components/props.html#props-declaration) uit die ons daar mee had geholpen waardoor het wel weer werkte.
 
 ## Het gebruiken van Componenten
 
