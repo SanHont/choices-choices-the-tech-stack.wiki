@@ -1,5 +1,7 @@
 # Het opzetten van mijn website
 
+## De eerste stap
+
 Ik heb eerst een nuxt project gestart in de code, dit heb ik gedaan door in de terminal de volgende command line te typen:
 
 `npx nuxi@latest init <project-name>`
@@ -7,6 +9,8 @@ Ik heb eerst een nuxt project gestart in de code, dit heb ik gedaan door in de t
 Hierdoor kreeg ik het eerste opzetje al mee van Nuxt, vervolgens installeerde ik node door in de terminal `node install` te typen.
 
 Hoe ik wist dat ik het op deze manier moest opstarten heb ik gelezen in de documentatie van [Nuxt](https://nuxt.com/docs/getting-started/installation).
+
+## Mijn CMS Linken
 
 Vervolgens wou ik de Dato CMS ook nog linken met mijn project, ook dit heb ik online opgezocht hoe ik dit moest doen en kwam toen in de documentatie van [Dato](https://www.datocms.com/docs/nuxt) terecht, ik heb dit gevolgd en vervolgens een beetje mee geëxperimenteerd. In mijn code ziet het er als volgt uit:
 
@@ -35,6 +39,8 @@ export default (options) => {
 ```
 
 Dit duurde wel een tijdje voordat het helemaal gelukt was maar vervolgens was het goed geïnstalleerd alleen wist ik niet helemaal hoe ik met Dato moest werken, ik heb hier toen hulp voor gevraagd aan Tolga die ook met Dato werkte. Hij liet mij zien hoe ik dat kon doen en op die manier wist ik ook hoe ik de data kon aanmaken in Dato.
+
+## Het gebruiken van Componenten
 
 Voor mijn website werkten we met best veel componenten, en hoe ik dit in Nuxt moest gebruiken wist ik nog niet. Ik heb daarvoor wat onderzoek gedaan en ook dit kon ik in de documentatie van [Nuxt](https://nuxt.com/docs/guide/directory-structure/components) terug vinden. Ik heb deze vervolgens aangemaakt en het werkte allemaal goed. 
 
